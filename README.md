@@ -10,7 +10,7 @@ Statyczna strona w [Astro](https://astro.build), hostowana za darmo na GitHub Pa
 | --- | --- | --- |
 | Start | `src/pages/index.astro` | `src/content/glowna.json` |
 | Oferta i cennik | `src/pages/oferta.astro` | `src/content/oferta.json` |
-| Opinie | `src/pages/opinie.astro` | `src/content/opinie.json` |
+| O mnie | `src/pages/o-mnie.astro` | `src/content/omnie.json` + opis z `glowna.json` |
 | Kontakt + formularz | `src/pages/kontakt.astro` | `src/content/kontakt.json` |
 | Polityka prywatności | `src/pages/polityka-prywatnosci.astro` | `src/content/polityka.json` |
 
@@ -53,11 +53,9 @@ Ochrona przed spamem: ukryte pole i minimalny czas wypełniania.
 Pod adresem `/admin/` działa [Sveltia CMS](https://github.com/sveltia/sveltia-cms).
 Logowanie: „Sign In with Token” + fine-grained token GitHub z dostępem tylko do tego repozytorium (Contents: Read and write).
 
-## Propozycje wyglądu
+## Wygląd
 
-Na etapie wyboru projektu w prawym dolnym rogu jest przełącznik A / B / C
-(A: szałwia, B: pudrowy róż, C: jasny i minimalny). Można też dodać do adresu `?wariant=b`.
-Po wyborze: w `src/site.config.ts` ustaw `domyslnyWariant` i `pokazWarianty: false`.
+Wybrany wariant kolorystyki: A (szałwia).
 
 ## Zasady tekstów
 

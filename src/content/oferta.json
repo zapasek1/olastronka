@@ -1,11 +1,11 @@
 {
-  "wstep": "Każdy pies i kot jest inny, dlatego nie korzystam z gotowych schematów. Plan żywienia powstaje na podstawie badań, rozmowy z Tobą i tego, co realnie da się wprowadzić w Twoim domu.",
+  "naglowek": "Poznaj zdrową miskę!",
+  "wstep": "Każde zwierzę to osobna historia. Każdy plan żywienia powstaje indywidualnie na podstawie aktualnych wyników badań Twojego pupila, szczegółowego wywiadu z Tobą i tego co realnie możemy wprowadzić w Wasze życie.",
   "uslugi": [
     {
       "nazwa": "Pierwsza konsultacja",
       "podtytul": "Dla zwierzaków, które poznaję po raz pierwszy",
       "czas": "do 60 minut",
-      "cena": "",
       "forma": "Online lub w gabinecie",
       "zawiera": [
         "omówienie ankiety i wyników badań",
@@ -13,57 +13,111 @@
         "wybór sposobu karmienia: karma gotowa, dieta gotowana lub surowa",
         "indywidualny plan żywienia przesłany mailem",
         "odpowiedź na pytania, które pojawią się po konsultacji"
-      ]
+      ],
+      "kiedy": ""
     },
     {
       "nazwa": "Konsultacja kontrolna",
       "podtytul": "Dla zwierzaków, z którymi już się znamy",
       "czas": "do 30 minut",
-      "cena": "",
       "forma": "Online lub w gabinecie",
       "zawiera": [
-        "sprawdzenie, jak dieta się sprawdza w praktyce",
+        "sprawdzenie, jak dieta się sprawdza",
         "omówienie wagi, samopoczucia i nowych wyników",
         "poprawki w jadłospisie",
         "plan na kolejne tygodnie"
+      ],
+      "kiedy": "Zwykle po 6-12 tygodniach od wprowadzenia diety, z aktualnymi wynikami badań. Dotyczy terminu krótszego niż 1 rok od daty pierwszej konsultacji."
+    }
+  ],
+  "po_konsultacji_naglowek": "Po konsultacji otrzymasz:",
+  "po_konsultacji": [
+    "zalecenia dietetyczne z planem wprowadzania diety krok po kroku",
+    "przepisy na start (BARF/BACF) albo dobraną karmę z dawką dzienną",
+    "plan suplementacji z kolejnością wprowadzania",
+    "podpowiedź, gdzie kupić składniki",
+    "termin konsultacji kontrolnej i badania do powtórzenia"
+  ],
+  "terminy": "Zalecenia wysyłam mailem w ciągu 7 dni roboczych. Przez 2 tygodnie od ich otrzymania możesz przysłać jednego maila ze wszystkimi pytaniami. W odpowiedzi rozwiewam wątpliwości.",
+  "modele_naglowek": "Jak możemy zdrowo karmić?",
+  "modele_wstep": "Nie ma jednej najlepszej diety. Wybieramy sposób karmienia, który pasuje do stanu zdrowia i wieku zwierzęcia, Twojego budżetu i preferencji.",
+  "modele": [
+    {
+      "nazwa": "Dieta gotowana (BACF)",
+      "opis": "Domowe posiłki z gotowanych składników, z przepisem i dedykowaną suplementacją dopasowaną do potrzeb psa lub kota."
+    },
+    {
+      "nazwa": "Dieta surowa (BARF)",
+      "opis": "Surowy model żywienia: mięso, podroby i dodatki w wyliczonych proporcjach, z instrukcją, jak bezpiecznie przygotować i przechowywać posiłki."
+    },
+    {
+      "nazwa": "Karma gotowa",
+      "opis": "Mokra, półwilgotna lub sucha. Dobór zależny od potrzeb zwierzęcia i Twoich możliwości. Plan posiłków wraz z porcją na dzień."
+    }
+  ],
+  "przygotuj_naglowek": "Co przygotować na konsultację?",
+  "przygotuj_grupy": [
+    {
+      "naglowek": "O zwierzaku",
+      "id": "",
+      "punkty": [
+        "aktualną wagę, ocenę aktywności",
+        "przy konsultacji online: 2 zdjęcia, z góry i z boku oraz opcjonalnie film w ruchu",
+        "listę leków i suplementów, które dostaje"
+      ]
+    },
+    {
+      "naglowek": "O jedzeniu",
+      "id": "",
+      "punkty": [
+        "co je teraz: preferencje, nazwę karmy i ile dziennie (w gramach), a przy diecie domowej informacje o konkretnych składnikach i sposobie przygotowania",
+        "co pojawiało się w misce w przeszłości",
+        "orientacyjny miesięczny budżet na żywienie psa lub kota"
+      ]
+    },
+    {
+      "naglowek": "Wyniki badań",
+      "id": "badania",
+      "punkty": [
+        "podstawowe badanie krwi (morfologia i biochemia z jonogramem, z uwzględnieniem parametrów wątrobowych, lipazy DGGR, parametrów nerkowych) nie starsze niż 3 miesiące",
+        "wszystkie inne badania, które już masz, np. moczu, kału, USG jamy brzusznej"
       ]
     }
   ],
-  "uwagi": "Zalecenia wysyłam mailem w ciągu 7 dni roboczych od konsultacji. Przez 2 tygodnie od ich otrzymania możesz dopytać o wszystko, co będzie niejasne.",
-  "modele_naglowek": "Jak można karmić?",
-  "modele_wstep": "Nie ma jednej najlepszej diety dla wszystkich. Pomogę wybrać taką, która pasuje do zdrowia zwierzaka, Twojego czasu i budżetu.",
-  "modele": [
-    { "nazwa": "Karma gotowa", "opis": "Dobiorę karmę suchą, mokrą lub weterynaryjną i podpowiem, ile jej podawać. Najwygodniejsza opcja na co dzień." },
-    { "nazwa": "Dieta gotowana (BACF)", "opis": "Domowe posiłki z gotowanych składników, uzupełnione o to, czego w nich brakuje. Dla tych, którzy lubią wiedzieć, co jest w misce." },
-    { "nazwa": "Dieta surowa (BARF)", "opis": "Surowe mięso, podroby i dodatki w dobrze wyliczonych proporcjach. Pokażę, jak przygotować ją bezpiecznie." }
-  ],
-  "badania_naglowek": "Jakie badania przygotować?",
-  "badania_wstep": "Wyniki pomagają mi dobrać dietę do tego, co dzieje się w organizmie. Powinny być aktualne, czyli nie starsze niż 3 miesiące w dniu konsultacji.",
-  "badania_wymagane": [
-    "morfologia krwi",
-    "biochemia krwi: wątroba, nerki i trzustka",
-    "poszerzony jonogram (wapń, fosfor, sód, potas, chlor, magnez)"
-  ],
-  "badania_dodatkowe": [
-    "witamina B12, kwas foliowy, żelazo i hormony tarczycy",
-    "badanie ogólne moczu (konieczne przy chorobach nerek i dróg moczowych)",
-    "badanie kału w kierunku pasożytów",
-    "USG jamy brzusznej",
-    "echo serca i pomiar ciśnienia u ras, które mają skłonność do chorób serca"
-  ],
-  "przygotuj_naglowek": "Co jeszcze warto przygotować?",
-  "przygotuj": [
-    "listę leków i suplementów, także tych podawanych w lecznicy",
-    "co zwierzak je teraz: nazwę karmy, smak i ilość w gramach na dzień, a przy diecie domowej przepis",
-    "przysmaki, gryzaki i oleje, które dostaje, z przybliżoną ilością",
-    "aktualną wagę",
-    "przy konsultacji online: zdjęcie zwierzaka z góry i z boku",
-    "orientacyjny miesięczny budżet na jedzenie"
-  ],
+  "przygotuj_uwaga": "Nie masz aktualnych badań? Napisz o tym w zgłoszeniu kontaktowym. Podpowiem, które warto zrobić w Waszej sytuacji.",
   "faq": [
-    { "pytanie": "Czy konsultacja online wystarczy?", "odpowiedz": "W większości przypadków tak. Do ułożenia diety najważniejsze są badania, dokładny wywiad i zdjęcia zwierzaka, a to wszystko da się przekazać zdalnie." },
-    { "pytanie": "Czy muszę przejść na dietę domową?", "odpowiedz": "Nie. Wiele zwierzaków świetnie radzi sobie na dobrze dobranej karmie gotowej. Wybieramy to, co pasuje do zdrowia zwierzaka i Twoich możliwości." },
-    { "pytanie": "Mój pies lub kot nie ma jeszcze badań. Co robić?", "odpowiedz": "Napisz do mnie. Podpowiem, które badania będą potrzebne, i umówimy termin, kiedy wyniki będą gotowe." },
-    { "pytanie": "Czy zajmujesz się kotami?", "odpowiedz": "Tak, pracuję zarówno z psami, jak i z kotami, także z kotami wybrednymi i przewlekle chorymi." }
-  ]
+    {
+      "pytanie": "Czy konsultacja online wystarczy?",
+      "odpowiedz": "W większości przypadków tak. Do ułożenia diety najważniejsze są badania, dokładny wywiad i zdjęcia zwierzaka, a to wszystko da się przekazać zdalnie."
+    },
+    {
+      "pytanie": "Czy muszę przejść na dietę domową?",
+      "odpowiedz": "Nie zawsze jest taka konieczność. Wiele zwierzaków świetnie radzi sobie na dobrze dobranej karmie gotowej. Wybieramy to, co pasuje do zdrowia zwierzaka i Twoich możliwości."
+    },
+    {
+      "pytanie": "Mój pies lub kot nie ma jeszcze badań. Co robić?",
+      "odpowiedz": "Napisz do mnie. Podpowiem, które badania będą potrzebne, i umówimy termin, kiedy wyniki będą gotowe."
+    },
+    {
+      "pytanie": "Czy zajmujesz się kotami?",
+      "odpowiedz": "Tak, pracuję zarówno z psami, jak i z kotami, także z kotami wybrednymi i przewlekle chorymi."
+    },
+    {
+      "pytanie": "Zwierzę nie chce jeść nowej diety. Co wtedy?",
+      "odpowiedz": "Dietę wprowadzamy stopniowo, próbujemy różnych konsystencji i dosmaczania dostosowanych do indywidualnych potrzeb i preferencji zwierzaka. W ciągu 2 tygodni od przesłania zaleceń możemy również dokonać zmian w planie żywieniowym."
+    },
+    {
+      "pytanie": "Ile trwa przejście na nową dietę?",
+      "odpowiedz": "Zwykle od tygodnia do kilku tygodni, zależnie od zwierzęcia."
+    },
+    {
+      "pytanie": "Czy mogę kupować mięso w zwykłym sklepie?",
+      "odpowiedz": "Tak. Najważniejsze, żeby było świeże i klasyfikowane jako zdatne do spożycia przez ludzi (human grade)."
+    },
+    {
+      "pytanie": "Czy dieta zastąpi leczenie?",
+      "odpowiedz": "Nie. Wspiera leczenie, a lekarz prowadzący pozostaje pierwszym kontaktem w razie pogorszenia samopoczucia."
+    }
+  ],
+  "zastrzezenie": "Konsultacja dietetyczna jest wsparciem i nie zastępuje wizyty u lekarza prowadzącego."
 }

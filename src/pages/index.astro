@@ -3,8 +3,7 @@ import Base from '../layouts/Base.astro';
 import Art from '../components/Art.astro';
 import g from '../content/glowna.json';
 import ustawienia from '../content/ustawienia.json';
-import opinie from '../content/opinie.json';
-import { asset, href, md } from '../lib/util';
+import { asset, href, md, mdInline } from '../lib/util';
 ---
 <Base page="start">
   <section class="hero">
@@ -12,7 +11,6 @@ import { asset, href, md } from '../lib/util';
     <div class="hero__blob hero__blob--b" aria-hidden="true"></div>
     <div class="hero__inner wrap">
       <div class="hero__text" data-reveal>
-        <p class="eyebrow">{ustawienia.tytul} {ustawienia.imie_nazwisko}</p>
         <h1>{g.hero_naglowek}</h1>
         <p class="lead">{g.hero_tekst}</p>
         <div class="actions">
@@ -20,7 +18,7 @@ import { asset, href, md } from '../lib/util';
           <a class="btn" href={href('oferta/')}>Zobacz ofertę</a>
         </div>
         <ul class="chips">
-          {g.hero_etykiety.map((e) => <li>{e}</li>)}
+          {g.hero_etykiety.map((e) => <li><a href={e.link.startsWith('#') ? e.link : href(e.link)}>{e.tekst}</a></li>)}
         </ul>
       </div>
       <div class="hero__art" data-reveal>
@@ -33,18 +31,16 @@ import { asset, href, md } from '../lib/util';
     </div>
   </section>
 
-  <section class="section" aria-labelledby="kiedy">
+  <section class="section" aria-labelledby="kiedy-h" id="kiedy">
     <div class="wrap">
       <header class="section__head" data-reveal>
-        <h2 id="kiedy">{g.kiedy_naglowek}</h2>
-        <p>{g.kiedy_wstep}</p>
+        <h2 id="kiedy-h">{g.kiedy_naglowek}</h2>
       </header>
       <ul class="tiles">
         {g.kiedy.map((k, i) => (
           <li class="tile" data-reveal style={`--d:${(i % 4) * 70}ms`}>
             <Art name="paw" class="tile__icon" />
-            <h3>{k.tytul}</h3>
-            <p>{k.opis}</p>
+            <p>{k.tytul && <><strong>{k.tytul}:</strong> </>}{k.opis}</p>
           </li>
         ))}
       </ul>
@@ -59,16 +55,16 @@ import { asset, href, md } from '../lib/util';
       <header class="section__head" data-reveal>
         <h2 id="kroki">{g.kroki_naglowek}</h2>
       </header>
-      <ol class="steps">
+      <ol class="steps steps--5">
         {g.kroki.map((k, i) => (
           <li class="step" data-reveal style={`--d:${i * 90}ms`}>
             <span class="step__num" aria-hidden="true">{i + 1}</span>
             <h3>{k.tytul}</h3>
-            <p>{k.opis}</p>
+            <p set:html={mdInline(k.opis)} />
           </li>
         ))}
       </ol>
-      <p class="center" data-reveal><a class="btn" href={href('oferta/#badania')}>Co przygotować na konsultację?</a></p>
+      <p class="center" data-reveal><a class="btn" href={href('oferta/#przygotuj')}>Co przygotować na konsultację?</a></p>
     </div>
     <div class="wave" aria-hidden="true">
       <svg viewBox="0 0 1440 90" preserveAspectRatio="none"><path d="M0 50c240-40 480-40 720 0s480 40 720 0v40H0z" /></svg>
@@ -89,26 +85,11 @@ import { asset, href, md } from '../lib/util';
         <h2 id="o-mnie">{g.o_mnie_naglowek}</h2>
         <div class="prose" set:html={md(g.o_mnie_tekst)} />
         <p class="signature">{ustawienia.tytul} {ustawienia.imie_nazwisko}</p>
+        <p class="more"><a class="btn" href={href('o-mnie/')}>Więcej o mnie</a></p>
       </div>
     </div>
   </section>
 
-  {opinie.opinie.length > 0 && (
-    <section class="section section--soft" aria-labelledby="opinie">
-      <div class="wrap">
-        <header class="section__head" data-reveal><h2 id="opinie">Co mówią opiekunowie</h2></header>
-        <div class="quotes">
-          {opinie.opinie.slice(0, 3).map((o: any) => (
-            <figure class="quote" data-reveal>
-              <blockquote>{o.tresc}</blockquote>
-              <figcaption>{o.autor}{o.zwierze && `, opiekun(ka) ${o.zwierze}`}</figcaption>
-            </figure>
-          ))}
-        </div>
-        <p class="center"><a class="btn" href={href('opinie/')}>Wszystkie opinie</a></p>
-      </div>
-    </section>
-  )}
 
   <section class="cta" aria-labelledby="cta">
     <div class="wrap cta__inner" data-reveal>

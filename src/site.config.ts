@@ -8,6 +8,6 @@ export const techConfig = {
 
   // Przełącznik propozycji kolorystycznych (A/B/C) widoczny na stronie.
   // Po wyborze wariantu: ustaw domyslnyWariant i zmień pokazWarianty na false.
-  pokazWarianty: true,
+  pokazWarianty: false,
   domyslnyWariant: 'a' as 'a' | 'b' | 'c',
 };

@@ -1,29 +1,81 @@
 {
   "hero_naglowek": "Dietetyka psów i kotów",
-  "hero_tekst": "Pomagam ułożyć żywienie, które naprawdę pasuje do Twojego zwierzaka: do jego zdrowia, wieku i apetytu, a także do Twojego codziennego rytmu. Spokojnie, krok po kroku i bez trudnych słów.",
-  "hero_etykiety": ["Psy i koty", "Karma gotowa, BARF i BACF", "Online i w gabinecie"],
-  "kiedy_naglowek": "Kiedy warto przyjść na konsultację?",
-  "kiedy_wstep": "Nie trzeba czekać na chorobę. Z dietetykiem warto porozmawiać zawsze, gdy masz wątpliwości, czy miska daje Twojemu zwierzakowi to, czego potrzebuje.",
+  "hero_tekst": "Wspieram dietetycznie Twojego pupila, układając plan żywieniowy dopasowany do jego zdrowia, wieku i apetytu, a także do Twojego codziennego rytmu.",
+  "hero_etykiety": [
+    {
+      "tekst": "Psy i koty",
+      "link": "#kiedy"
+    },
+    {
+      "tekst": "Karma gotowa, BARF i BACF",
+      "link": "oferta/#modele"
+    },
+    {
+      "tekst": "Online i w gabinecie",
+      "link": "kontakt/#formularz"
+    }
+  ],
+  "kiedy_naglowek": "Kiedy warto się umówić?",
   "kiedy": [
-    { "tytul": "Zdrowy pies lub kot", "opis": "Chcesz mieć pewność, że dieta jest dobrze dobrana. To najprostsza profilaktyka na długie lata." },
-    { "tytul": "Nadwaga", "opis": "Plan odchudzania bez głodzenia, z bezpiecznym tempem i pomysłami na więcej ruchu." },
-    { "tytul": "Alergie i nietolerancje", "opis": "Dieta z jednym źródłem białka i prostym składem, która pomaga znaleźć to, co szkodzi." },
-    { "tytul": "Choroby nerek", "opis": "Mniej fosforu na początku choroby, a później ilość białka dopasowana do wyników badań." },
-    { "tytul": "Trzustka, wątroba i jelita", "opis": "Lżej strawne posiłki z mniejszą ilością tłuszczu, gdy przewód pokarmowy potrzebuje odpoczynku." },
-    { "tytul": "Cukrzyca", "opis": "Mniej węglowodanów i stały rytm posiłków, które ułatwiają utrzymanie dobrego poziomu cukru." },
-    { "tytul": "Choroba nowotworowa", "opis": "Żywienie jako wsparcie leczenia, które pomaga zachować siły i apetyt." },
-    { "tytul": "Dieta domowa", "opis": "Chcesz gotować albo karmić na surowo? Ułożę zbilansowany jadłospis, w którym niczego nie zabraknie." }
+    {
+      "tytul": "",
+      "opis": "Zwierzę jest zdrowe, ale masz wątpliwości, czy to, co je, mu wystarcza. Zbilansowana dieta jako część profilaktyki."
+    },
+    {
+      "tytul": "Waży za dużo",
+      "opis": "ustalimy bezpieczne tempo chudnięcia i cel redukcji. Z troską o stawy."
+    },
+    {
+      "tytul": "Waży za mało",
+      "opis": "ocena zapotrzebowania w rekonwalescencji i odbudowa prawidłowej masy ciała."
+    },
+    {
+      "tytul": "Alergie i nietolerancje",
+      "opis": "dieta eliminacyjna z prostym składem, najczęściej z jednym źródłem białka na początek."
+    },
+    {
+      "tytul": "Choroba nerek",
+      "opis": "dieta dopasowana do stadium i wyników badań, w porozumieniu z Waszym nefrologiem."
+    },
+    {
+      "tytul": "Przewlekłe wymioty i nawracająca biegunka",
+      "opis": "lekkostrawne posiłki, wsparcie trzustki i wątroby."
+    },
+    {
+      "tytul": "Cukrzyca, zaburzenia endokrynologiczne",
+      "opis": "dieta, która pomaga utrzymać stabilną glikemię i poziomy hormonów."
+    },
+    {
+      "tytul": "",
+      "opis": "Chcesz samodzielnie przygotowywać posiłki, z troską, żeby niczego w diecie nie zabrakło."
+    }
   ],
   "kroki_naglowek": "Jak wygląda współpraca?",
   "kroki": [
-    { "tytul": "Napisz do mnie", "opis": "Wypełnij krótki formularz. Odezwę się, żeby ustalić termin i formę spotkania." },
-    { "tytul": "Przygotuj informacje", "opis": "Dostaniesz ankietę o zwierzaku. Odeślij ją razem z aktualnymi wynikami badań." },
-    { "tytul": "Porozmawiajmy", "opis": "Na konsultacji omawiamy zdrowie, nawyki i Twoje możliwości. Razem wybieramy sposób karmienia." },
-    { "tytul": "Plan żywienia", "opis": "Zalecenia i jadłospis dostajesz mailem. Jeśli pojawią się pytania, możesz do mnie napisać." }
+    {
+      "tytul": "Skontaktuj się",
+      "opis": "Napisz w formularzu, z czym przychodzisz. Wspólnie ustalimy dogodny termin (online lub stacjonarnie)."
+    },
+    {
+      "tytul": "Przygotuj informacje",
+      "opis": "Wypełniasz ankietę o zwierzęciu i przesyłasz aktualne badania (więcej o badaniach [tutaj](oferta/#badania))."
+    },
+    {
+      "tytul": "Konsultacja",
+      "opis": "Rozmawiamy o zdrowiu, nawykach i o tym, jakie żywienie będzie optymalnym rozwiązaniem dla kondycji Twojego zwierzęcia."
+    },
+    {
+      "tytul": "Zalecenia i przepisy wysyłane mailem",
+      "opis": "Otrzymujesz plan działania krok po kroku. Przez 2 tygodnie możesz dopytać o wszystko w jednym mailu."
+    },
+    {
+      "tytul": "Kontrola",
+      "opis": "Po kilku tygodniach sprawdzamy, jak dieta się sprawdza i w razie potrzeby ją korygujemy."
+    }
   ],
-  "o_mnie_naglowek": "Cześć, jestem Ola",
+  "o_mnie_naglowek": "Let’s meat!",
   "o_mnie_zdjecie": "",
-  "o_mnie_tekst": "Jestem lekarzem weterynarii i zajmuję się żywieniem psów i kotów. Współpracuję z gabinetami weterynaryjnymi i stale się szkolę, między innymi z gastroenterologii oraz dietoterapii chorób jelit, trzustki i wątroby.\n\nWierzę, że dobra dieta nie musi być skomplikowana. Ma pasować do zwierzaka i do domu, w którym mieszka. Dlatego tłumaczę wszystko prostym językiem i układam plan, który da się naprawdę wprowadzić w życie.",
+  "o_mnie_tekst": "Jestem lekarką weterynarii, zoodietetyczką oraz wielką miłośniczką dobrego i odżywczego jedzenia. Doświadczenie zdobyte w pracy internistycznej pozwala mi spojrzeć szeroko na indywidualne potrzeby zwierzęcia jak i jego Opiekuna. Szczególną uwagę poświęcam szerzeniu wiedzy z zakresu gastroenterologii. Wsparcie żywieniowe w chorobach jelit, żołądka jak również wątroby i trzustki stanowi ważną część mojej praktyki. Wierzę, że dieta może stanowić realne wsparcie dla zdrowia Twojego pupila. Pierwsze rezultaty obserwowałam bowiem jeszcze w trakcie studiów, decydując się na zmiany w żywieniu mojego kociego towarzysza Bazyla, który stał się inspiracją do dalszego rozwoju.\n\nW swojej pracy stawiam na prostą komunikację i praktyczne podejście do planu żywieniowego, który da się wprowadzić skutecznie w Wasze wspólne życie 🐾",
   "cta_naglowek": "Zacznijmy od jednej wiadomości",
   "cta_tekst": "Opisz w kilku zdaniach, z czym przychodzisz. Odpiszę i podpowiem, od czego zacząć."
 }

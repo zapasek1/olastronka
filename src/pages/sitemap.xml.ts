@@ -1,6 +1,6 @@
 import type { APIRoute } from 'astro';
 
-const pages = ['', 'oferta/', 'opinie/', 'kontakt/', 'polityka-prywatnosci/'];
+const pages = ['', 'oferta/', 'o-mnie/', 'kontakt/', 'polityka-prywatnosci/'];
 
 export const GET: APIRoute = ({ site }) => {
   const base = new URL(import.meta.env.BASE_URL.replace(/\/?$/, '/'), site);

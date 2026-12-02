@@ -23,3 +23,10 @@ export function md(text: string | undefined): string {
 export function telHref(phone: string): string {
   return 'tel:' + phone.replace(/[^\d+]/g, '');
 }
+
+/** Krótki markdown w jednej linii (np. link „tutaj”); linki względne dostają prefiks bazowy. */
+export function mdInline(text: string | undefined): string {
+  if (!text) return '';
+  const html = marked.parseInline(text, { async: false }) as string;
+  return html.replace(/href="(?!https?:|mailto:|tel:|#|\/)([^"]*)"/g, (_m, p) => `href="${href(p)}"`);
+}

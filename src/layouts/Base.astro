@@ -12,7 +12,7 @@ import { asset, href } from '../lib/util';
 interface Props {
   title?: string;
   description?: string;
-  page: 'start' | 'oferta' | 'opinie' | 'kontakt' | 'inne';
+  page: 'start' | 'oferta' | 'o-mnie' | 'kontakt' | 'inne';
 }
 const { title, description, page } = Astro.props;
 const brand = ustawienia.nazwa_strony;
@@ -23,8 +23,7 @@ const siteUrl = new URL(import.meta.env.BASE_URL, Astro.site).href;
 const nav = [
   { id: 'start', label: 'Start', path: '' },
   { id: 'oferta', label: 'Oferta', path: 'oferta/' },
-  { id: 'opinie', label: 'Opinie', path: 'opinie/' },
-  { id: 'kontakt', label: 'Kontakt', path: 'kontakt/' },
+  { id: 'o-mnie', label: 'O mnie', path: 'o-mnie/' },
 ];
 
 const structuredData = {
@@ -84,7 +83,7 @@ const year = new Date().getFullYear();
     <header class="top">
       <div class="top__inner wrap">
         <a class="brand" href={href('')} aria-label="Meat the vet, strona główna">
-          <Logo size={52} />
+          <Logo size={60} />
           <span class="brand__text">
             <span class="brand__name">{brand}</span>
             <span class="brand__sub">dietetyka psów i kotów</span>
@@ -102,6 +101,9 @@ const year = new Date().getFullYear();
           </ul>
           <a class="btn btn--solid btn--small" href={href('kontakt/#formularz')}>Umów konsultację</a>
         </nav>
+      </div>
+      <div class="subbar">
+        <p class="wrap">{ustawienia.tytul} {ustawienia.imie_nazwisko}</p>
       </div>
     </header>
 
@@ -130,6 +132,7 @@ const year = new Date().getFullYear();
           <h2 class="foot__h">Na skróty</h2>
           <ul class="foot__links">
             {nav.map((n) => <li><a href={href(n.path)}>{n.label}</a></li>)}
+            <li><a href={href('kontakt/#formularz')}>Umów konsultację</a></li>
             <li><a href={href('polityka-prywatnosci/')}>Polityka prywatności</a></li>
           </ul>
         </div>
