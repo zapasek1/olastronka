@@ -1,7 +1,7 @@
 {
   "wstep": "Napisz, z czym przychodzisz. Odpowiadam zwykle w ciągu kilku dni roboczych i wspólnie ustalamy termin oraz formę konsultacji.",
   "lokalizacje": [
-    { "nazwa": "Konsultacje online", "adres": "", "opis": "Rozmowa wideo, z każdego miejsca w Polsce." },
+    { "nazwa": "Konsultacje online", "adres": "", "opis": "Rozmowa wideo, z każdego miejsca na świecie." },
     { "nazwa": "Gabinet", "adres": "", "opis": "" }
   ],
   "form_naglowek": "Formularz zgłoszeniowy",

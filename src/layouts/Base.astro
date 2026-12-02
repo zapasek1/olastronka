@@ -35,7 +35,6 @@ const structuredData = {
   image: new URL(asset('og-image.png'), Astro.site).href,
   email: ustawienia.email,
   telephone: ustawienia.telefon || undefined,
-  areaServed: 'PL',
   founder: { '@type': 'Person', name: ustawienia.imie_nazwisko, jobTitle: ustawienia.rola },
   sameAs: [ustawienia.instagram_url, ustawienia.facebook_url].filter(Boolean),
   location: kontakt.lokalizacje
@@ -85,7 +84,7 @@ const year = new Date().getFullYear();
         <a class="brand" href={href('')} aria-label="Meat the vet, strona główna">
           <Logo size={60} />
           <span class="brand__text">
-            <span class="brand__name">{brand}</span>
+            <span class="brand__name">{ustawienia.tytul} {ustawienia.imie_nazwisko}</span>
             <span class="brand__sub">dietetyka psów i kotów</span>
           </span>
         </a>
@@ -101,9 +100,6 @@ const year = new Date().getFullYear();
           </ul>
           <a class="btn btn--solid btn--small" href={href('kontakt/#formularz')}>Umów konsultację</a>
         </nav>
-      </div>
-      <div class="subbar">
-        <p class="wrap">{ustawienia.tytul} {ustawienia.imie_nazwisko}</p>
       </div>
     </header>
 

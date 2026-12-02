@@ -126,7 +126,7 @@ img { max-width: 100%; display: block; }
 .top__inner { display: flex; align-items: center; justify-content: space-between; gap: 1rem; padding-block: 0.7rem; }
 .brand { display: flex; align-items: center; gap: 0.75rem; text-decoration: none; color: var(--ink); }
 .brand__text { display: flex; flex-direction: column; line-height: 1.15; }
-.brand__name { font-family: 'Fraunces Variable', serif; font-weight: 600; font-size: 1.3rem; }
+.brand__name { font-family: 'Fraunces Variable', serif; font-weight: 600; font-size: 1.2rem; }
 .brand__sub { font-size: 0.82rem; color: var(--muted); }
 .logo { flex: none; border-radius: 50%; }
 
